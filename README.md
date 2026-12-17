@@ -2,7 +2,7 @@
 
 **AI Automation & Python Backend Developer** · Final-year Software Engineering student at COMSATS University Islamabad, Attock Campus
 
-I build AI agents, automation and the backends behind them. I am currently a Web Development Intern at Webhive, working on MCP and RAG projects and Django websites.
+I build AI agents, automation and the backends behind them. I am currently a Web Development Intern at WebHive Technologies, working on MCP and RAG projects and Django websites.
 
 **Open to internships and junior roles in AI automation and backend development.** Contact me on [LinkedIn](https://www.linkedin.com/in/muhammad-f56).
 
@@ -17,7 +17,11 @@ A Windows desktop agent that reads architecture documents and UML diagrams and w
 - Ships as a single `.exe` that needs no Python installation
 - `Python` `PySide6` `DeepSeek API` `PyInstaller` `pytest` · [Video demo](https://youtu.be/BUVssftMS9o)
 
-### [Leadmorrow](https://github.com/Fahad13-jpg/lead-gen-system) (final-year project)
+<img src="images/space-fractions-menu.png" width="480" alt="Main menu of Space Fractions, the desktop game the agent generated">
+
+*Space Fractions, the desktop game the agent generated*
+
+### [Leadmorrow](https://leadmorrow.tech) (final-year project)
 
 A live AI lead generation and outreach platform, built by a team of two. I was responsible for the backend.
 
@@ -26,11 +30,17 @@ A live AI lead generation and outreach platform, built by a team of two. I was r
 - Covered by 1,280 automated server tests
 - `Node.js` `PostgreSQL` `n8n` `Groq` `React` `Docker` · [leadmorrow.tech](https://leadmorrow.tech)
 
+<img src="images/leadmorrow-home.png" width="410" alt="Leadmorrow home page showing messages waiting for approval"> <img src="images/leadmorrow-approve.png" width="410" alt="Leadmorrow screen where a person reads and approves each message">
+
+*Shown with demo data*
+
 ### [Folio Commons (StudyHub)](https://github.com/Fahad13-jpg/studyhub)
 
 A Django study platform with groups, session scheduling, chat and notifications. The first version was built in six hours at COMBITS 2025 and finished as **runner-up**.
 
 - `Python` `Django` `PostgreSQL` · [Live website](https://studyhub-fahad.vercel.app/)
+
+<img src="images/studyhub-home.png" width="480" alt="Folio Commons landing page">
 
 ### More work
 
