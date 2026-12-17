@@ -42,6 +42,14 @@ A Django study platform with groups, session scheduling, chat and notifications.
 
 <img src="images/studyhub-home.png" width="480" alt="Folio Commons landing page">
 
+### [Rango Rose](https://github.com/Fahad13-jpg/rango-rose)
+
+A product website with a scroll-driven hero section, a catalogue and a Django REST API.
+
+- `Next.js` `TypeScript` `Tailwind CSS` `Django REST Framework` · [Live website](https://rango-rose-3zz3.vercel.app/)
+
+<img src="images/rango-rose-home.png" width="480" alt="Rango Rose home page">
+
 ### More work
 
 | Project | What it does | Stack |
@@ -49,7 +57,6 @@ A Django study platform with groups, session scheduling, chat and notifications.
 | [AI Email Responder](https://github.com/Fahad13-jpg/OptimusAutomate_EmailResponder) | Classifies Gmail messages and drafts replies for human review | n8n, Groq, Gmail API |
 | [Social Media Generator](https://github.com/Fahad13-jpg/OptimusAutomate_SocialMediaGenerator) | Turns one topic into 21 posts across three platforms | n8n, Groq, Google Sheets |
 | [Dental Clinic AI Receptionist](https://drive.google.com/file/d/1sgKDrvGicjdLmr3-vQQIDqWChIbIqu_j/view) (video) | Urdu and English voice agent that books appointments | Retell AI, n8n, PostgreSQL |
-| [Rango Rose](https://github.com/Fahad13-jpg/rango-rose) | Product website with a Django REST API | Next.js, TypeScript, Django |
 
 ## Skills
 
