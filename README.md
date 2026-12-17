@@ -21,7 +21,7 @@ A Windows desktop agent that reads architecture documents and UML diagrams and w
 
 *Space Fractions, the desktop game the agent generated*
 
-### [Leadmorrow](https://leadmorrow.tech) (final-year project)
+### [Leadmorrow](https://github.com/Fahad13-jpg/leadmorrow) (final-year project)
 
 A live AI lead generation and outreach platform, built by a team of two. I was responsible for the backend.
 
