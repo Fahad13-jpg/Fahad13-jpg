@@ -1,3 +1,5 @@
+![Muhammad Fahad banner](images/image-be733721.png)
+
 # Muhammad Fahad
 
 **AI Automation & Python Backend Developer** · Final-year Software Engineering student at COMSATS University Islamabad, Attock Campus
